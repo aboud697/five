@@ -2,22 +2,22 @@
 const users = {
     'killian': {
         password: 'kikidebondy',
-        lastName: 'Killian',
-        firstName: 'Cholet',
+        lastName: 'Cholet',
+        firstName: 'Killian',
         age: 16,
         origin: 'France'
     },
     'Scrapyzz': {
         password: 'kaka123',
-        lastName: 'Kais',
-        firstName: 'Nguyen',
+        lastName: 'Nguyen',
+        firstName: 'Kais',
         age: 16,
         origin: 'Espagne,France,Algerie'
     },
     'Idriss': {
         password: 'idriss69',
-        lastName: 'Idriss',
-        firstName: 'Jaouad',
+        lastName: 'Jaouad',
+        firstName: 'Idriss',
         age: 15,
         origin: 'France,Tunisie'
     },
@@ -30,15 +30,15 @@ const users = {
     },
     'Aboud': {
         password: 'bouboud',
-        lastName: 'Abdallah',
-        firstName: 'Jaouad',
+        lastName: 'Jaouad',
+        firstName: 'Abdallah',
         age: 16,
         origin: 'France,Tunisie'
     },
     'Ethan': {
         password: 'tatan',
-        lastName: 'Ethan',
-        firstName: 'Gardechaux',
+        lastName: 'Gardechaux',
+        firstName: 'Ethan',
         age: 15,
         origin: 'Allemagne,France'
     }
