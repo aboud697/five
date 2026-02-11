@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard">
+            <header>
+                <h1>Tableau de Bord</h1>
+                <button id="logoutBtn" class="logout-btn">Déconnexion</button>
+            </header>
+            
+            <div class="user-info">
+                <h2>Informations utilisateur</h2>
+                <div class="info-card">
+                    <p><strong>Nom :</strong> <span id="userLastName"></span></p>
+                    <p><strong>Prénom :</strong> <span id="userFirstName"></span></p>
+                    <p><strong>Âge :</strong> <span id="userAge"></span> ans</p>
+                    <p><strong>Origine :</strong> <span id="userOrigin"></span></p>
+                    <p><strong>Identifiant :</strong> <span id="userUsername"></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
