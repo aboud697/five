@@ -1,46 +1,46 @@
 // Base de données des utilisateurs
 const users = {
-    'martin123': {
-        password: 'password123',
-        lastName: 'Martin',
-        firstName: 'Jean',
-        age: 28,
+    'killian': {
+        password: 'kikidebondy',
+        lastName: 'Killian',
+        firstName: 'Cholet',
+        age: 16,
         origin: 'France'
     },
-    'garcia456': {
-        password: 'secret456',
-        lastName: 'Garcia',
-        firstName: 'Maria',
-        age: 34,
-        origin: 'Espagne'
+    'Scrapyzz': {
+        password: 'kaka123',
+        lastName: 'Kais',
+        firstName: 'Nguyen',
+        age: 16,
+        origin: 'Espagne,France,Algerie'
     },
-    'mueller789': {
-        password: 'pass789',
-        lastName: 'Müller',
-        firstName: 'Hans',
-        age: 42,
-        origin: 'Allemagne'
+    'Idriss': {
+        password: 'idriss69',
+        lastName: 'Idriss',
+        firstName: 'Jaouad',
+        age: 15,
+        origin: 'France,Tunisie'
     },
-    'dubois321': {
-        password: 'mdp321',
-        lastName: 'Dubois',
-        firstName: 'Sophie',
-        age: 25,
-        origin: 'Belgique'
+    'Shemsi': {
+        password: 'thenoob69',
+        lastName: 'Sasi',
+        firstName: 'Shemsi',
+        age: 15,
+        origin: 'France,Algerie'
     },
-    'rossi654': {
-        password: 'ciao654',
-        lastName: 'Rossi',
-        firstName: 'Marco',
-        age: 31,
-        origin: 'Italie'
+    'Aboud': {
+        password: 'bouboud',
+        lastName: 'Abdallah',
+        firstName: 'Jaouad',
+        age: 16,
+        origin: 'France,Tunisie'
     },
-    'smith987': {
-        password: 'hello987',
-        lastName: 'Smith',
-        firstName: 'Emily',
-        age: 29,
-        origin: 'Angleterre'
+    'Ethan': {
+        password: 'tatan',
+        lastName: 'Ethan',
+        firstName: 'Gardechaux',
+        age: 15,
+        origin: 'Allemagne,France'
     }
 };
 
